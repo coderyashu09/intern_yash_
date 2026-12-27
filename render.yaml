@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: aerotwin-backend
+    runtime: python
+    plan: free
+    rootDir: AeroTwin
+    buildCommand: pip install -r requirements-cloud.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /docs
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: PYTHONPATH
+        value: /opt/render/project/src/AeroTwin
+      - key: AEROTWIN_ENV
+        value: production
+      - key: AEROTWIN_APP_ROOT
+        value: /opt/render/project/src/AeroTwin
+      - key: AEROTWIN_RAW_DATA_ROOT
+        value: /opt/render/project/src
+      - key: AEROTWIN_CONFIG_PATH
+        value: /opt/render/project/src/AeroTwin/configs/project_config.yaml
+      - key: AEROTWIN_DATABASE_URL
+        value: sqlite:////tmp/aerotwin.db
+      - key: AEROTWIN_CORS_ORIGINS
+        value: "*"
+      - key: AEROTWIN_SECRET_KEY
+        generateValue: true
