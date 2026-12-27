@@ -13,8 +13,9 @@ import psutil
 import torch
 import yaml
 
+APP_ROOT = Path(os.environ.get("AEROTWIN_APP_ROOT", Path(__file__).resolve().parents[2]))
 DEFAULT_CONFIG_PATH = Path(
-    os.environ.get("AEROTWIN_CONFIG_PATH", "D:/AeroPnn/AeroTwin/configs/project_config.yaml")
+    os.environ.get("AEROTWIN_CONFIG_PATH", APP_ROOT / "configs" / "project_config.yaml")
 )
 
 
@@ -34,6 +35,13 @@ def load_config(config_path: str | Path | None = None) -> dict[str, Any]:
         val = os.environ.get(env_key)
         if val:
             paths[cfg_key] = val
+    # Cloud/Linux portability: remap the original Windows D:/AeroPnn paths
+    # to this checkout when they do not exist on the current machine.
+    repo_root = APP_ROOT.parent
+    for key, value in list(paths.items()):
+        if isinstance(value, str) and value.startswith("D:/AeroPnn") and not Path(value).exists():
+            suffix = value[len("D:/AeroPnn"):].lstrip("/")
+            paths[key] = str(repo_root / suffix) if suffix else str(repo_root)
     return cfg
 
 
@@ -59,7 +67,7 @@ def get_device(preferred: str = "auto") -> torch.device:
 def inspect_hardware() -> dict[str, Any]:
     """Collect factual host hardware and runtime software specifications."""
     vm = psutil.virtual_memory()
-    app_root = Path(os.environ.get("AEROTWIN_APP_ROOT", "D:/AeroPnn/AeroTwin"))
+    app_root = APP_ROOT
     disk = psutil.disk_usage(str(app_root.anchor or app_root))
     info: dict[str, Any] = {
         "os": platform.platform(),
