@@ -1,0 +1,409 @@
+{
+  "baseline": {
+    "model_tag": "airfrans_mlp_baseline",
+    "arch": "mlp_baseline",
+    "use_physics": false,
+    "split_name": "scarce",
+    "epochs_completed": 35,
+    "cancelled": false,
+    "best_val_loss": 0.223692,
+    "field_metrics": {
+      "ux": {
+        "mae": 8.528133392333984,
+        "rmse": 14.040141105651855,
+        "rel_l2": 0.2807847559452057,
+        "r2": 0.7951919436454773
+      },
+      "uy": {
+        "mae": 6.656703472137451,
+        "rmse": 16.359466552734375,
+        "rel_l2": 0.551211953163147,
+        "r2": 0.6720303297042847
+      },
+      "p": {
+        "mae": 434.7844543457031,
+        "rmse": 1472.2418212890625,
+        "rel_l2": 0.4557976722717285,
+        "r2": 0.7866671085357666
+      },
+      "nut": {
+        "mae": 0.0005783761735074222,
+        "rmse": 0.0014915423234924674,
+        "rel_l2": 0.5347541570663452,
+        "r2": 0.6961531639099121
+      }
+    },
+    "physics_residuals": {
+      "continuity_rms_s_inv": 146.81040954589844,
+      "momentum_rms_m_s2": 64766.9296875,
+      "normalized_continuity_rms": 2.9362081909179687,
+      "normalized_momentum_rms": 25.906771875
+    },
+    "aerodynamic_surface_metrics": {
+      "n_eval_cases": 15,
+      "cl_mae": 0.1969397491000016,
+      "cd_p_mae": 0.03390062560949948,
+      "cp_rmse_mean": 0.6079148237903913,
+      "cases": [
+        {
+          "case_id": "airFoil2D_SST_31.812_1.334_0.371_3.287_0.0_19.548",
+          "alpha_deg": 1.334,
+          "reynolds": 2036619.7183098593,
+          "cl_ref": 0.14939,
+          "cl_pred": -0.51888,
+          "cd_p_ref": 0.00321,
+          "cd_p_pred": 0.03708,
+          "cp_rmse": 0.63808
+        },
+        {
+          "case_id": "airFoil2D_SST_39.741_14.642_3.175_3.316_1.0_10.583",
+          "alpha_deg": 14.642,
+          "reynolds": 2544238.156209987,
+          "cl_ref": 1.61819,
+          "cl_pred": 1.6156,
+          "cd_p_ref": 0.02012,
+          "cd_p_pred": 0.0456,
+          "cp_rmse": 0.88843
+        },
+        {
+          "case_id": "airFoil2D_SST_85.752_6.341_0.382_6.715_8.448",
+          "alpha_deg": 6.341,
+          "reynolds": 5489884.7631242,
+          "cl_ref": 0.74976,
+          "cl_pred": 0.99981,
+          "cd_p_ref": 0.00288,
+          "cd_p_pred": 0.03408,
+          "cp_rmse": 0.98782
+        },
+        {
+          "case_id": "airFoil2D_SST_80.247_1.078_1.298_5.983_0.0_5.593",
+          "alpha_deg": 1.078,
+          "reynolds": 5137451.984635083,
+          "cl_ref": 0.241,
+          "cl_pred": 0.33875,
+          "cd_p_ref": 0.00058,
+          "cd_p_pred": -0.01638,
+          "cp_rmse": 0.27732
+        },
+        {
+          "case_id": "airFoil2D_SST_61.728_9.994_3.311_7.957_1.0_7.685",
+          "alpha_deg": 9.994,
+          "reynolds": 3951856.5941101154,
+          "cl_ref": 1.42246,
+          "cl_pred": 1.4122,
+          "cd_p_ref": 0.00838,
+          "cd_p_pred": 0.00647,
+          "cp_rmse": 1.86399
+        },
+        {
+          "case_id": "airFoil2D_SST_65.202_-3.411_1.499_5.063_12.467",
+          "alpha_deg": -3.411,
+          "reynolds": 4174263.7644046093,
+          "cl_ref": -0.19776,
+          "cl_pred": -0.23051,
+          "cd_p_ref": 0.00173,
+          "cd_p_pred": -0.00191,
+          "cp_rmse": 0.10064
+        },
+        {
+          "case_id": "airFoil2D_SST_58.451_-4.262_3.372_4.615_1.0_19.965",
+          "alpha_deg": -4.262,
+          "reynolds": 3742061.4596670936,
+          "cl_ref": -0.16598,
+          "cl_pred": 0.00839,
+          "cd_p_ref": 0.00317,
+          "cd_p_pred": -0.06265,
+          "cp_rmse": 0.51914
+        },
+        {
+          "case_id": "airFoil2D_SST_86.75_14.13_0.471_5.71_17.904",
+          "alpha_deg": 14.13,
+          "reynolds": 5553777.208706786,
+          "cl_ref": 1.39888,
+          "cl_pred": 1.4387,
+          "cd_p_ref": 0.01416,
+          "cd_p_pred": -0.10768,
+          "cp_rmse": 1.587
+        },
+        {
+          "case_id": "airFoil2D_SST_37.251_6.299_1.193_5.155_17.506",
+          "alpha_deg": 6.299,
+          "reynolds": 2384827.1446862994,
+          "cl_ref": 0.75566,
+          "cl_pred": 0.26426,
+          "cd_p_ref": 0.00497,
+          "cd_p_pred": -0.07754,
+          "cp_rmse": 0.85228
+        },
+        {
+          "case_id": "airFoil2D_SST_43.677_-1.764_0.243_7.109_0.0_19.17",
+          "alpha_deg": -1.764,
+          "reynolds": 2796222.791293214,
+          "cl_ref": -0.14966,
+          "cl_pred": -0.08112,
+          "cd_p_ref": 0.00292,
+          "cd_p_pred": 0.02363,
+          "cp_rmse": 0.23851
+        },
+        {
+          "case_id": "airFoil2D_SST_90.574_8.095_5.69_1.526_10.267",
+          "alpha_deg": 8.095,
+          "reynolds": 5798591.549295775,
+          "cl_ref": 1.40105,
+          "cl_pred": 1.0093,
+          "cd_p_ref": 0.00666,
+          "cd_p_pred": -0.00615,
+          "cp_rmse": 0.31563
+        },
+        {
+          "case_id": "airFoil2D_SST_90.102_0.155_4.394_4.125_19.322",
+          "alpha_deg": 0.155,
+          "reynolds": 5768373.879641485,
+          "cl_ref": 0.43977,
+          "cl_pred": 0.38666,
+          "cd_p_ref": 0.00322,
+          "cd_p_pred": 0.03972,
+          "cp_rmse": 0.13211
+        },
+        {
+          "case_id": "airFoil2D_SST_40.676_-2.366_6.027_6.14_15.943",
+          "alpha_deg": -2.366,
+          "reynolds": 2604097.311139565,
+          "cl_ref": 0.42971,
+          "cl_pred": 0.6845,
+          "cd_p_ref": 0.00399,
+          "cd_p_pred": -0.03339,
+          "cp_rmse": 0.31351
+        },
+        {
+          "case_id": "airFoil2D_SST_57.682_-2.023_5.676_5.094_12.787",
+          "alpha_deg": -2.023,
+          "reynolds": 3692829.7055057622,
+          "cl_ref": 0.42892,
+          "cl_pred": 0.14043,
+          "cd_p_ref": 0.00243,
+          "cd_p_pred": 0.01361,
+          "cp_rmse": 0.20088
+        },
+        {
+          "case_id": "airFoil2D_SST_60.295_-0.953_1.701_6.885_1.0_6.221",
+          "alpha_deg": -0.953,
+          "reynolds": 3860115.2368758004,
+          "cl_ref": 0.07121,
+          "cl_pred": -0.05897,
+          "cd_p_ref": 0.0007,
+          "cd_p_pred": -0.00599,
+          "cp_rmse": 0.20338
+        }
+      ]
+    },
+    "train_seconds": 177.09,
+    "test_inference_ms_total": 2485.37,
+    "param_count": 113668,
+    "checkpoint": "D:\\AeroPnn\\AeroTwin\\artifacts\\models\\airfrans_mlp_baseline.pt"
+  },
+  "rans_pinn": {
+    "model_tag": "airfrans_rans_pinn",
+    "arch": "rans_resnet",
+    "use_physics": true,
+    "split_name": "scarce",
+    "epochs_completed": 35,
+    "cancelled": false,
+    "best_val_loss": 0.191628,
+    "field_metrics": {
+      "ux": {
+        "mae": 8.476410865783691,
+        "rmse": 13.889949798583984,
+        "rel_l2": 0.27778124809265137,
+        "r2": 0.7995502352714539
+      },
+      "uy": {
+        "mae": 6.612076759338379,
+        "rmse": 14.861299514770508,
+        "rel_l2": 0.5007333755493164,
+        "r2": 0.7293493747711182
+      },
+      "p": {
+        "mae": 487.58038330078125,
+        "rmse": 1526.5572509765625,
+        "rel_l2": 0.4726134240627289,
+        "r2": 0.7706357836723328
+      },
+      "nut": {
+        "mae": 0.0004471208667382598,
+        "rmse": 0.001310362247750163,
+        "rel_l2": 0.4697968363761902,
+        "r2": 0.7654873132705688
+      }
+    },
+    "physics_residuals": {
+      "continuity_rms_s_inv": 20.763357162475586,
+      "momentum_rms_m_s2": 1229.773193359375,
+      "normalized_continuity_rms": 0.4152671432495117,
+      "normalized_momentum_rms": 0.49190927734375
+    },
+    "aerodynamic_surface_metrics": {
+      "n_eval_cases": 15,
+      "cl_mae": 0.1762912455249945,
+      "cd_p_mae": 0.03590562870172032,
+      "cp_rmse_mean": 0.6023552586634954,
+      "cases": [
+        {
+          "case_id": "airFoil2D_SST_31.812_1.334_0.371_3.287_0.0_19.548",
+          "alpha_deg": 1.334,
+          "reynolds": 2036619.7183098593,
+          "cl_ref": 0.14939,
+          "cl_pred": 0.29029,
+          "cd_p_ref": 0.00321,
+          "cd_p_pred": -0.04892,
+          "cp_rmse": 0.4964
+        },
+        {
+          "case_id": "airFoil2D_SST_39.741_14.642_3.175_3.316_1.0_10.583",
+          "alpha_deg": 14.642,
+          "reynolds": 2544238.156209987,
+          "cl_ref": 1.61819,
+          "cl_pred": 1.52345,
+          "cd_p_ref": 0.02012,
+          "cd_p_pred": -0.07359,
+          "cp_rmse": 1.02819
+        },
+        {
+          "case_id": "airFoil2D_SST_85.752_6.341_0.382_6.715_8.448",
+          "alpha_deg": 6.341,
+          "reynolds": 5489884.7631242,
+          "cl_ref": 0.74976,
+          "cl_pred": 0.7561,
+          "cd_p_ref": 0.00288,
+          "cd_p_pred": 0.04662,
+          "cp_rmse": 1.23783
+        },
+        {
+          "case_id": "airFoil2D_SST_80.247_1.078_1.298_5.983_0.0_5.593",
+          "alpha_deg": 1.078,
+          "reynolds": 5137451.984635083,
+          "cl_ref": 0.241,
+          "cl_pred": 0.30989,
+          "cd_p_ref": 0.00058,
+          "cd_p_pred": -0.00316,
+          "cp_rmse": 0.15486
+        },
+        {
+          "case_id": "airFoil2D_SST_61.728_9.994_3.311_7.957_1.0_7.685",
+          "alpha_deg": 9.994,
+          "reynolds": 3951856.5941101154,
+          "cl_ref": 1.42246,
+          "cl_pred": 1.12074,
+          "cd_p_ref": 0.00838,
+          "cd_p_pred": 0.01503,
+          "cp_rmse": 1.91181
+        },
+        {
+          "case_id": "airFoil2D_SST_65.202_-3.411_1.499_5.063_12.467",
+          "alpha_deg": -3.411,
+          "reynolds": 4174263.7644046093,
+          "cl_ref": -0.19776,
+          "cl_pred": -0.14671,
+          "cd_p_ref": 0.00173,
+          "cd_p_pred": -0.00579,
+          "cp_rmse": 0.19475
+        },
+        {
+          "case_id": "airFoil2D_SST_58.451_-4.262_3.372_4.615_1.0_19.965",
+          "alpha_deg": -4.262,
+          "reynolds": 3742061.4596670936,
+          "cl_ref": -0.16598,
+          "cl_pred": -0.26413,
+          "cd_p_ref": 0.00317,
+          "cd_p_pred": 0.00616,
+          "cp_rmse": 0.24281
+        },
+        {
+          "case_id": "airFoil2D_SST_86.75_14.13_0.471_5.71_17.904",
+          "alpha_deg": 14.13,
+          "reynolds": 5553777.208706786,
+          "cl_ref": 1.39888,
+          "cl_pred": 1.44288,
+          "cd_p_ref": 0.01416,
+          "cd_p_pred": -0.12748,
+          "cp_rmse": 1.36308
+        },
+        {
+          "case_id": "airFoil2D_SST_37.251_6.299_1.193_5.155_17.506",
+          "alpha_deg": 6.299,
+          "reynolds": 2384827.1446862994,
+          "cl_ref": 0.75566,
+          "cl_pred": 0.71645,
+          "cd_p_ref": 0.00497,
+          "cd_p_pred": -0.0578,
+          "cp_rmse": 0.81
+        },
+        {
+          "case_id": "airFoil2D_SST_43.677_-1.764_0.243_7.109_0.0_19.17",
+          "alpha_deg": -1.764,
+          "reynolds": 2796222.791293214,
+          "cl_ref": -0.14966,
+          "cl_pred": -0.0269,
+          "cd_p_ref": 0.00292,
+          "cd_p_pred": -0.01911,
+          "cp_rmse": 0.23394
+        },
+        {
+          "case_id": "airFoil2D_SST_90.574_8.095_5.69_1.526_10.267",
+          "alpha_deg": 8.095,
+          "reynolds": 5798591.549295775,
+          "cl_ref": 1.40105,
+          "cl_pred": 0.92127,
+          "cd_p_ref": 0.00666,
+          "cd_p_pred": -0.04966,
+          "cp_rmse": 0.35152
+        },
+        {
+          "case_id": "airFoil2D_SST_90.102_0.155_4.394_4.125_19.322",
+          "alpha_deg": 0.155,
+          "reynolds": 5768373.879641485,
+          "cl_ref": 0.43977,
+          "cl_pred": 0.21877,
+          "cd_p_ref": 0.00322,
+          "cd_p_pred": 0.02237,
+          "cp_rmse": 0.231
+        },
+        {
+          "case_id": "airFoil2D_SST_40.676_-2.366_6.027_6.14_15.943",
+          "alpha_deg": -2.366,
+          "reynolds": 2604097.311139565,
+          "cl_ref": 0.42971,
+          "cl_pred": -0.07508,
+          "cd_p_ref": 0.00399,
+          "cd_p_pred": -0.01387,
+          "cp_rmse": 0.29175
+        },
+        {
+          "case_id": "airFoil2D_SST_57.682_-2.023_5.676_5.094_12.787",
+          "alpha_deg": -2.023,
+          "reynolds": 3692829.7055057622,
+          "cl_ref": 0.42892,
+          "cl_pred": -0.04135,
+          "cd_p_ref": 0.00243,
+          "cd_p_pred": 0.00313,
+          "cp_rmse": 0.22823
+        },
+        {
+          "case_id": "airFoil2D_SST_60.295_-0.953_1.701_6.885_1.0_6.221",
+          "alpha_deg": -0.953,
+          "reynolds": 3860115.2368758004,
+          "cl_ref": 0.07121,
+          "cl_pred": 0.072,
+          "cd_p_ref": 0.0007,
+          "cd_p_pred": -0.00694,
+          "cp_rmse": 0.25914
+        }
+      ]
+    },
+    "train_seconds": 226.34,
+    "test_inference_ms_total": 1944.67,
+    "param_count": 414468,
+    "checkpoint": "D:\\AeroPnn\\AeroTwin\\artifacts\\models\\airfrans_rans_pinn.pt"
+  },
+  "plot_path": "D:\\AeroPnn\\AeroTwin\\artifacts\\plots\\airfrans_model_comparison.png"
+}

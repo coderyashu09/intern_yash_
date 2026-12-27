@@ -1,0 +1,523 @@
+{
+  "audited_at_utc": "2026-12-27T07:09:02.420997+00:00",
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.15",
+    "cpu_processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cpu_physical_cores": 10,
+    "cpu_logical_cores": 16,
+    "ram_total_gb": 15.64,
+    "ram_available_gb": 4.14,
+    "disk_total_gb": 302.83,
+    "disk_free_gb": 141.14,
+    "torch_version": "2.14.1+cu126",
+    "cuda_available": true,
+    "gpu_count": 1,
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "vram_total_gb": 8.0,
+        "compute_capability": "8.9",
+        "cuda_version": "12.6"
+      }
+    ]
+  },
+  "airfrans": {
+    "manifest_path": "D:\\AeroPnn\\Dataset\\Dataset\\manifest.json",
+    "manifest_sha256": "3d1320005bcf3d94df80df2bf8338dd6ce6d394c6beafa14849b4ce1de7def13",
+    "split_counts": {
+      "full_train": 800,
+      "scarce_train": 200,
+      "reynolds_train": 504,
+      "aoa_train": 804,
+      "full_test": 200,
+      "reynolds_test": 496,
+      "aoa_test": 196
+    },
+    "unique_cases_in_manifest": 1000,
+    "verified_complete_cases": 1000,
+    "missing_folders": [],
+    "incomplete_folders": [],
+    "total_vtk_size_gb": 14.001,
+    "sample_schemas": [
+      {
+        "case": "airFoil2D_SST_31.283_-4.156_0.919_6.98_14.32",
+        "internal_n_points": 177416,
+        "internal_n_cells": 176178,
+        "internal_arrays": [
+          "nut",
+          "p",
+          "U",
+          "implicit_distance",
+          "vtkOriginalPointIds"
+        ],
+        "internal_stats": {
+          "nut": {
+            "shape": [
+              177416
+            ],
+            "min": 0.0,
+            "max": 0.0052757300436496735,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "p": {
+            "shape": [
+              177416
+            ],
+            "min": -643.2445068359375,
+            "max": 489.9435119628906,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "U": {
+            "shape": [
+              177416,
+              3
+            ],
+            "min": -35.28562545776367,
+            "max": 44.01582336425781,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "implicit_distance": {
+            "shape": [
+              177416
+            ],
+            "min": -3.5426716219114405,
+            "max": -0.0,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "vtkOriginalPointIds": {
+            "shape": [
+              177416
+            ],
+            "min": 114.0,
+            "max": 261888.0,
+            "nan_count": 0,
+            "inf_count": 0
+          }
+        },
+        "aerofoil_n_points": 994,
+        "aerofoil_arrays": [
+          "nut",
+          "p",
+          "U",
+          "Normals"
+        ],
+        "freestream_n_points": 1706,
+        "freestream_arrays": [
+          "nut",
+          "p",
+          "U"
+        ]
+      },
+      {
+        "case": "airFoil2D_SST_62.439_0.739_1.117_3.141_0.0_19.989",
+        "internal_n_points": 180543,
+        "internal_n_cells": 179283,
+        "internal_arrays": [
+          "nut",
+          "p",
+          "U",
+          "implicit_distance",
+          "vtkOriginalPointIds"
+        ],
+        "internal_stats": {
+          "nut": {
+            "shape": [
+              180543
+            ],
+            "min": 0.0,
+            "max": 0.010622325353324413,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "p": {
+            "shape": [
+              180543
+            ],
+            "min": -1754.31494140625,
+            "max": 1952.7650146484375,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "U": {
+            "shape": [
+              180543,
+              3
+            ],
+            "min": -38.64117431640625,
+            "max": 84.37662506103516,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "implicit_distance": {
+            "shape": [
+              180543
+            ],
+            "min": -3.520388957140384,
+            "max": -0.0,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "vtkOriginalPointIds": {
+            "shape": [
+              180543
+            ],
+            "min": 114.0,
+            "max": 266488.0,
+            "nan_count": 0,
+            "inf_count": 0
+          }
+        },
+        "aerofoil_n_points": 1017,
+        "aerofoil_arrays": [
+          "nut",
+          "p",
+          "U",
+          "Normals"
+        ],
+        "freestream_n_points": 1727,
+        "freestream_arrays": [
+          "nut",
+          "p",
+          "U"
+        ]
+      },
+      {
+        "case": "airFoil2D_SST_93.5_4.825_2.941_5.156_14.251",
+        "internal_n_points": 170607,
+        "internal_n_cells": 169414,
+        "internal_arrays": [
+          "nut",
+          "p",
+          "U",
+          "implicit_distance",
+          "vtkOriginalPointIds"
+        ],
+        "internal_stats": {
+          "nut": {
+            "shape": [
+              170607
+            ],
+            "min": 0.0,
+            "max": 0.01733437553048134,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "p": {
+            "shape": [
+              170607
+            ],
+            "min": -6597.68017578125,
+            "max": 4375.77978515625,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "U": {
+            "shape": [
+              170607,
+              3
+            ],
+            "min": -23.538249969482422,
+            "max": 136.8365020751953,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "implicit_distance": {
+            "shape": [
+              170607
+            ],
+            "min": -3.539919818031549,
+            "max": -0.0,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "vtkOriginalPointIds": {
+            "shape": [
+              170607
+            ],
+            "min": 114.0,
+            "max": 251728.0,
+            "nan_count": 0,
+            "inf_count": 0
+          }
+        },
+        "aerofoil_n_points": 949,
+        "aerofoil_arrays": [
+          "nut",
+          "p",
+          "U",
+          "Normals"
+        ],
+        "freestream_n_points": 1661,
+        "freestream_arrays": [
+          "nut",
+          "p",
+          "U"
+        ]
+      }
+    ]
+  },
+  "pinn_benchmarks": {
+    "burgers_shock": {
+      "path": "D:\\AeroPnn\\02_PINN_Benchmarks\\burgers_shock.mat",
+      "size_bytes": 207944,
+      "sha256": "f4d11e6798b8d29b6829984952b04adcc470d9bf70dd7e56c7985cd8e316c4bf",
+      "arrays": {
+        "x": {
+          "shape": [
+            256,
+            1
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "t": {
+          "shape": [
+            100,
+            1
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "usol": {
+          "shape": [
+            256,
+            100
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        }
+      }
+    },
+    "cylinder_nektar_wake": {
+      "path": "D:\\AeroPnn\\cylinder_nektar_wake.mat",
+      "size_bytes": 24081984,
+      "sha256": "99d9e1f9da7d2dff113ff2723373237b455e2de6c6747ac681846fe86fbba3d0",
+      "arrays": {
+        "X_star": {
+          "shape": [
+            5000,
+            2
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "t": {
+          "shape": [
+            200,
+            1
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "U_star": {
+          "shape": [
+            5000,
+            2,
+            200
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "p_star": {
+          "shape": [
+            5000,
+            200
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        }
+      }
+    },
+    "cylinder_nektar_t0_vorticity": {
+      "path": "D:\\AeroPnn\\02_PINN_Benchmarks\\cylinder_nektar_t0_vorticity.mat",
+      "size_bytes": 1073687,
+      "sha256": "f7de5b15317b677cceaeae1fd85170b217b9e7ca2caa800c7f87bd4f4e796769",
+      "arrays": {
+        "modes": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "uint8",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "nel": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "uint16",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "w": {
+          "shape": [
+            1,
+            49852
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "x": {
+          "shape": [
+            1,
+            49852
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        },
+        "y": {
+          "shape": [
+            1,
+            49852
+          ],
+          "dtype": "float64",
+          "nan_count": 0,
+          "inf_count": 0
+        }
+      }
+    }
+  },
+  "nasa_naca0012": {
+    "directory": "D:\\AeroPnn\\04_NASA_NACA0012_Validation",
+    "file_count": 11,
+    "total_size_bytes": 921690,
+    "aggregate_sha256": "6ddb658c153b7b9e80b68962a84c8840f8627500433f6b397c91a0e41c65cc56",
+    "files": [
+      {
+        "name": "0012.abbottdata.cd.dat",
+        "size_bytes": 569,
+        "sha256": "21321fe22883672c344f3cd1369c69cdaf045ed8496cd0a976b741645c79e3d9"
+      },
+      {
+        "name": "0012.abbottdata.cl.dat",
+        "size_bytes": 696,
+        "sha256": "3ee6a0c198f6402c9fc5fd8affc1115c1e87ff943b8b02775df86a7cfa3c55f3"
+      },
+      {
+        "name": "0012.mccroskeydata.cl.dat",
+        "size_bytes": 250,
+        "sha256": "bf5848c235cedffef4e307f5cb52be1e7146bd5e480c202824a59d6d9754924e"
+      },
+      {
+        "name": "CL_Gregory_expdata.dat",
+        "size_bytes": 308,
+        "sha256": "0b7381a45412de50fcf0e0dddf67f1e8e35ba1a278bd4734fb7f16ad08df1f74"
+      },
+      {
+        "name": "CLCD_Ladson_expdata.dat",
+        "size_bytes": 1343,
+        "sha256": "78cd2f6aa4968e80f44cbf6c96f699bd9c6e45681d958ec528a10cf72ed23357"
+      },
+      {
+        "name": "CP_Gregory_expdata.dat",
+        "size_bytes": 1608,
+        "sha256": "38d8474bc67661c3cef5e4cd9eeddb95d4a436d06abc1f58a8518066f510647c"
+      },
+      {
+        "name": "CP_Ladson.dat",
+        "size_bytes": 6331,
+        "sha256": "547e022634a360cd7697813543348cd447ee0038cdbc8f00a5296c7822ec7af8"
+      },
+      {
+        "name": "n0012cf_cfl3d_sa.dat",
+        "size_bytes": 37903,
+        "sha256": "e7372151e535d3f89c2eb8b8260a1e69e6b6681bb33aacdd677967ad5403ba5e"
+      },
+      {
+        "name": "n0012clcd_cfl3d_sa.dat",
+        "size_bytes": 354,
+        "sha256": "b07afec6ce3ae4bf2f2d1a1d53785fde0a5ca68481a0d4186aa92754d811944e"
+      },
+      {
+        "name": "n0012cp_cfl3d_sa.dat",
+        "size_bytes": 48082,
+        "sha256": "2f1231eba6a7da0e988a6954ac34f2f420ff59a5e24fca331110f980cd881dd2"
+      },
+      {
+        "name": "n0012points_superbig_clust_fix.dat",
+        "size_bytes": 824246,
+        "sha256": "74e147db4fa052be7ab79465a756c55b39b1786bfd7141a86257e89586728ae1"
+      }
+    ]
+  },
+  "uiuc_airfoils": {
+    "directory": "D:\\AeroPnn\\03_Airfoil_Geometry_UIUC\\coord_seligFmt\\coord_seligFmt",
+    "file_count": 1684,
+    "total_size_bytes": 2581806,
+    "aggregate_sha256": "9c775cc982e712680db76c5e47c68da8bcd4bb60df955ef158ca8ca238edef8b",
+    "files": [
+      {
+        "name": "2032c.dat",
+        "size_bytes": 685,
+        "sha256": "c6cf3e09fcfaababd45a51bd355ec2eb5379831a8875b8df1a94899a72599cb1"
+      },
+      {
+        "name": "30p-30n-flap.dat",
+        "size_bytes": 5040,
+        "sha256": "f8824b36bb97b53d195a7348ff03fac463e78cec7d4ff95e8e17e4d180bd320e"
+      },
+      {
+        "name": "30p-30n-main.dat",
+        "size_bytes": 4535,
+        "sha256": "f9214bc119be640c1a76dd4c96f9be7143c5b414a6d8a4139bd8b04dfe8d60ce"
+      },
+      {
+        "name": "30p-30n-slat.dat",
+        "size_bytes": 4371,
+        "sha256": "32870853fc43e42a449d2f15eeade88baa96d2183f4f9fd80e91a1b0f892720b"
+      },
+      {
+        "name": "30p-30n.dat",
+        "size_bytes": 14074,
+        "sha256": "1b973fea5899d4558cad9643c823795049ad98450a1c472599a9f01cf11f00ad"
+      },
+      {
+        "name": "a18.dat",
+        "size_bytes": 918,
+        "sha256": "6939d6b184a3fda9f25b095e9b0b7eef2691813f22c15b1f5711a4f4346d250a"
+      },
+      {
+        "name": "a18sm.dat",
+        "size_bytes": 2228,
+        "sha256": "167eb000a32fa609ca71e7cd51bb7e59f0f1747b132b8b915a943ff0db5c7df4"
+      },
+      {
+        "name": "a63a108c.dat",
+        "size_bytes": 1285,
+        "sha256": "373ae9ec0e8a756f56ad54e7780d956b3a14cfc568bb26ee02411f40655922b8"
+      },
+      {
+        "name": "ag03.dat",
+        "size_bytes": 4885,
+        "sha256": "6ab655279b10366e816465568470fe64a01039e19eb29394d20f13d048da6335"
+      },
+      {
+        "name": "ag04.dat",
+        "size_bytes": 4866,
+        "sha256": "62a46fc5b9496e964c7164c9d0ae825de7cd3a4f830b7e52ce2d18f06782b6ea"
+      }
+    ]
+  },
+  "ghia_cavity": {
+    "path": "D:\\AeroPnn\\05_LidDrivenCavity_Ghia1982\\ghia_et_al_1982_lid_driven_cavity.dat",
+    "size_bytes": 2017,
+    "sha256": "d575b8c4af5839dec1390b7037d4d2e7bbe42b9add8540aa128e1a31b3ef0298"
+  }
+}

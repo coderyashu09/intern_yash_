@@ -1,0 +1,71 @@
+{
+  "airfrans": {
+    "total_cases": 1000,
+    "naca_4digit": 489,
+    "naca_5digit": 511,
+    "u_inf_min": 31.283,
+    "u_inf_max": 93.592,
+    "alpha_min": -4.94,
+    "alpha_max": 14.926,
+    "reynolds_min": 2002752.8809218952,
+    "reynolds_max": 5991805.377720871,
+    "splits": {
+      "full_train": 800,
+      "scarce_train": 200,
+      "reynolds_train": 504,
+      "aoa_train": 804,
+      "full_test": 200,
+      "reynolds_test": 496,
+      "aoa_test": 196
+    }
+  },
+  "uiuc": {
+    "parsed_count": 1684,
+    "failed_count": 0,
+    "thickness_ratio_median": 0.119315,
+    "camber_ratio_median": 0.030525
+  },
+  "burgers": {
+    "nx": 256,
+    "nt": 100,
+    "nu": 0.003183098861837907,
+    "u_min": -0.9999810273487268,
+    "u_max": 0.9999810273487268
+  },
+  "cylinder_wake": {
+    "n_points": 5000,
+    "n_timesteps": 200,
+    "t_range": [
+      0.0,
+      19.900000000000002
+    ],
+    "reynolds": 100.0,
+    "t0_vorticity_points": 49852
+  },
+  "ghia_cavity": {
+    "reynolds_numbers": [
+      100,
+      1000,
+      3200,
+      5000,
+      10000
+    ],
+    "is_experimental": false
+  },
+  "nasa_validation": {
+    "file_count": 11,
+    "files": [
+      "CLCD_Ladson_expdata.dat",
+      "CP_Ladson.dat",
+      "CP_Gregory_expdata.dat",
+      "CL_Gregory_expdata.dat",
+      "0012.abbottdata.cl.dat",
+      "0012.abbottdata.cd.dat",
+      "0012.mccroskeydata.cl.dat",
+      "n0012clcd_cfl3d_sa.dat",
+      "n0012cp_cfl3d_sa.dat",
+      "n0012cf_cfl3d_sa.dat",
+      "n0012points_superbig_clust_fix.dat"
+    ]
+  }
+}

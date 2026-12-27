@@ -1,0 +1,48 @@
+{
+  "airfrans_mlp_baseline": {
+    "interpolation_test": {
+      "n_cases": 12,
+      "ux_rel_l2": 0.2789,
+      "uy_rel_l2": 0.5627,
+      "p_rel_l2": 0.5695,
+      "nut_rel_l2": 0.5592
+    },
+    "reynolds_extrapolation": {
+      "n_cases": 12,
+      "ux_rel_l2": 0.2696,
+      "uy_rel_l2": 0.528,
+      "p_rel_l2": 0.2328,
+      "nut_rel_l2": 0.5721
+    },
+    "aoa_extrapolation": {
+      "n_cases": 12,
+      "ux_rel_l2": 0.2817,
+      "uy_rel_l2": 0.5399,
+      "p_rel_l2": 0.3589,
+      "nut_rel_l2": 0.494
+    }
+  },
+  "airfrans_rans_pinn": {
+    "interpolation_test": {
+      "n_cases": 12,
+      "ux_rel_l2": 0.2798,
+      "uy_rel_l2": 0.4989,
+      "p_rel_l2": 0.5222,
+      "nut_rel_l2": 0.544
+    },
+    "reynolds_extrapolation": {
+      "n_cases": 12,
+      "ux_rel_l2": 0.267,
+      "uy_rel_l2": 0.478,
+      "p_rel_l2": 0.3574,
+      "nut_rel_l2": 0.481
+    },
+    "aoa_extrapolation": {
+      "n_cases": 12,
+      "ux_rel_l2": 0.2902,
+      "uy_rel_l2": 0.5322,
+      "p_rel_l2": 0.3996,
+      "nut_rel_l2": 0.4264
+    }
+  }
+}

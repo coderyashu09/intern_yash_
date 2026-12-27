@@ -1,0 +1,9 @@
+# Raw 14.3 GB AirfRANS VTU/VTP archive (exceeds GitHub repo limits; download from official AirfRANS URL in DATA_MANIFEST.md)
+Dataset/
+
+# Partial/local scratch files
+*.crdownload
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.pyc

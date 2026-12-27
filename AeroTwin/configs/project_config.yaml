@@ -1,0 +1,117 @@
+# AeroTwin Configuration (paths can be overridden via environment variables)
+project:
+  name: "AeroTwin"
+  subtitle: "Physics-Informed Neural Networks for Aerodynamic Digital Twin and Fluid Flow Prediction"
+  company: "Infotact Solutions"
+  developer: "Yash Kanzariya"
+  role: "Data Associate L1 Intern"
+  submission_deadline: "2027-01-05"
+
+paths:
+  raw_root: "D:/AeroPnn"
+  airfrans_dir: "D:/AeroPnn/Dataset/Dataset"
+  airfrans_manifest: "D:/AeroPnn/Dataset/Dataset/manifest.json"
+  burgers_mat: "D:/AeroPnn/02_PINN_Benchmarks/burgers_shock.mat"
+  cylinder_wake_mat: "D:/AeroPnn/cylinder_nektar_wake.mat"
+  cylinder_vorticity_mat: "D:/AeroPnn/02_PINN_Benchmarks/cylinder_nektar_t0_vorticity.mat"
+  uiuc_dir: "D:/AeroPnn/03_Airfoil_Geometry_UIUC/coord_seligFmt/coord_seligFmt"
+  nasa_dir: "D:/AeroPnn/04_NASA_NACA0012_Validation"
+  ghia_dat: "D:/AeroPnn/05_LidDrivenCavity_Ghia1982/ghia_et_al_1982_lid_driven_cavity.dat"
+  app_root: "D:/AeroPnn/AeroTwin"
+  processed_dir: "D:/AeroPnn/AeroTwin/data/processed"
+  splits_dir: "D:/AeroPnn/AeroTwin/data/splits"
+  metadata_dir: "D:/AeroPnn/AeroTwin/data/metadata"
+  artifacts_dir: "D:/AeroPnn/AeroTwin/artifacts"
+
+physics:
+  air_nu_kinematic: 1.562e-5   # m^2/s (AirfRANS documented kinematic viscosity)
+  air_rho: 1.225               # kg/m^3 (standard sea-level air density for dimensional display when needed)
+  chord_length: 1.0            # m (AirfRANS chord length)
+  burgers_nu: 0.003183098861837907  # 0.01 / pi
+  cylinder_nu: 0.01            # nondimensional viscosity (Re = 100, D = 1, U_inf = 1)
+  cylinder_rho: 1.0
+
+training:
+  seed: 42
+  burgers:
+    smoke:
+      epochs: 500
+      hidden_dim: 32
+      num_layers: 4
+      n_collocation: 1000
+      n_ic: 100
+      n_bc: 50
+      n_data: 50
+      lr: 1.0e-3
+      lbfgs_steps: 50
+    standard:
+      epochs: 4000
+      hidden_dim: 64
+      num_layers: 5
+      n_collocation: 10000
+      n_ic: 256
+      n_bc: 100
+      n_data: 100
+      lr: 1.0e-3
+      lbfgs_steps: 300
+  cylinder:
+    smoke:
+      epochs: 300
+      hidden_dim: 64
+      num_layers: 4
+      n_data: 2000
+      n_collocation: 2000
+      lr: 1.0e-3
+    standard:
+      epochs: 3500
+      hidden_dim: 128
+      num_layers: 6
+      n_data: 15000
+      n_collocation: 15000
+      lr: 1.0e-3
+  cavity:
+    standard:
+      epochs: 3000
+      hidden_dim: 64
+      num_layers: 5
+      n_collocation: 8000
+      n_bc: 1200
+      lr: 1.0e-3
+      reynolds_list: [100, 400, 1000]
+  airfrans:
+    smoke:
+      split_name: "scarce"
+      max_train_cases: 16
+      max_val_cases: 4
+      max_test_cases: 8
+      points_per_case: 1024
+      surface_points_per_case: 256
+      epochs: 15
+      batch_size: 4096
+      hidden_dim: 128
+      num_layers: 4
+      lr: 1.0e-3
+    standard:
+      split_name: "scarce"
+      max_train_cases: 160
+      max_val_cases: 40
+      max_test_cases: 200
+      points_per_case: 4096
+      surface_points_per_case: 512
+      epochs: 60
+      batch_size: 8192
+      hidden_dim: 256
+      num_layers: 6
+      lr: 1.0e-3
+    full:
+      split_name: "full"
+      max_train_cases: 720
+      max_val_cases: 80
+      max_test_cases: 200
+      points_per_case: 4096
+      surface_points_per_case: 512
+      epochs: 80
+      batch_size: 16384
+      hidden_dim: 256
+      num_layers: 6
+      lr: 1.0e-3
